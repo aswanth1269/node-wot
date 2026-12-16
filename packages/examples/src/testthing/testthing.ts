@@ -160,18 +160,24 @@ WoT.produce({
         },
         "on-string": {
             title: "String Property Change",
-            description: "Event with number data that is emitted when the string property is written to",
-            data: { type: "number" },
+            description: "Event with string data that is emitted when the string property is written to",
+            data: { type: "string" },
         },
         "on-array": {
             title: "Array Property Change",
-            description: "Event with number data that is emitted when the array property is written to",
-            data: { type: "number" },
+            description: "Event with array data that is emitted when the array property is written to",
+            data: { type: "array", items: {} },
         },
         "on-object": {
             title: "Object Property Change",
-            description: "Event with number data that is emitted when the object property is written to",
-            data: { type: "number" },
+            description: "Event with object data that is emitted when the object property is written to",
+            data: {
+                type: "object",
+                properties: {
+                    id: { type: "integer" },
+                    name: { type: "string" },
+                },
+            },
         },
     },
 })
